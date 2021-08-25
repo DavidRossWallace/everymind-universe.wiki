@@ -1,0 +1,1 @@
+Universal path resolver
