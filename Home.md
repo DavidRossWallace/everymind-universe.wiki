@@ -48,7 +48,7 @@ Universe
 Engine
 
     controllers
-        Resolver
+        [Resolver](https://github.com/DavidRossWallace/everymind-universe/wiki/Resolver)
         Cooker
         Flattener
         Initializer
